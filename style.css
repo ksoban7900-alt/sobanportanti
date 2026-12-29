@@ -600,11 +600,26 @@ body.dark-theme .mini-tile span {
     font-size: 11px;
 }
 
+.it-card-link {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    cursor: pointer;
+}
+
+.it-card-link:hover h3 {
+    color: var(--accent);
+}
+
+.it-card-body h3 {
+    transition: color 150ms ease;
+}
+
 .it-card-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
-    padding-top: 16px;
+    padding: 16px 24px 22px;
     border-top: 1px solid var(--line);
 }
 

@@ -56,9 +56,9 @@ const IT_DETAILS = {
             "Protected Creator Dashboard with project metrics, profile editing, and full Add / Edit / Delete project CRUD.",
             "Modular React architecture: reusable components, Context API (Auth, Data, Toast), and modular CSS design tokens."
         ],
-        note: "Tip: Because DevConnect uses React Router, running this folder through VS Code Live Server or Vite gives the smoothest multi-route navigation.",
-        ctaLabel: "Launch DevConnect ↗",
-        ctaHref: "projects/devconnect/index.html"
+        note: "Deployed live on Netlify with full React Router navigation enabled.",
+        ctaLabel: "Open Live Site ↗",
+        ctaHref: "https://agent-6b2ff6cc4299632a57c4ea5c--devconnect-112.netlify.app/"
     }
 };
 
@@ -74,7 +74,7 @@ function openItModal(key) {
         </ul>
         <p style="padding:12px 14px;border-radius:8px;background:var(--surface-soft);color:var(--muted);font-size:12.5px;margin-bottom:20px;">${info.note}</p>
         <div style="display:flex;gap:10px;flex-wrap:wrap;">
-            <a class="btn btn-primary btn-sm" href="${info.ctaHref}" ${info.ctaHref.startsWith("projects/") ? 'target="_blank" rel="noopener noreferrer"' : ""}>${info.ctaLabel}</a>
+            <a class="btn btn-primary btn-sm" href="${info.ctaHref}" ${info.ctaHref.startsWith("http") || info.ctaHref.startsWith("projects/") ? 'target="_blank" rel="noopener noreferrer"' : ""}>${info.ctaLabel}</a>
             <button class="btn btn-secondary btn-sm" type="button" id="it-modal-done">Close</button>
         </div>
     `;
