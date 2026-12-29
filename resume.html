@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khan Soban — Resume</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 10mm 14mm;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+            color: #111827;
+            background: #ffffff;
+            font-size: 8.9pt;
+            line-height: 1.35;
+        }
+
+        a {
+            color: #3730a3;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .resume {
+            max-width: 780px;
+            margin: 0 auto;
+        }
+
+        .header {
+            padding-bottom: 8px;
+            margin-bottom: 8px;
+            border-bottom: 2px solid #1e293b;
+        }
+
+        .name {
+            margin: 0 0 3px;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 22pt;
+            font-weight: 700;
+            letter-spacing: -0.4px;
+            color: #0f172a;
+        }
+
+        .contact {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px 10px;
+            font-size: 8.9pt;
+            color: #334155;
+        }
+
+        .contact span.sep {
+            color: #94a3b8;
+        }
+
+        .portfolio-banner {
+            margin-top: 6px;
+            font-size: 8.9pt;
+            color: #0f172a;
+        }
+
+        .portfolio-banner strong {
+            font-weight: 600;
+        }
+
+        h2 {
+            margin: 9px 0 4px;
+            padding-bottom: 2px;
+            border-bottom: 1px solid #cbd5e1;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 10.8pt;
+            font-weight: 700;
+            color: #0f172a;
+            letter-spacing: 0.2px;
+        }
+
+        p {
+            margin: 0 0 4px;
+        }
+
+        ul {
+            margin: 2px 0 5px;
+            padding-left: 15px;
+        }
+
+        li {
+            margin-bottom: 2px;
+        }
+
+        .item-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 10px;
+            margin-top: 6px;
+            margin-bottom: 2px;
+        }
+
+        .item-title {
+            font-weight: 700;
+            color: #0f172a;
+            font-size: 9.8pt;
+        }
+
+        .item-meta {
+            font-size: 8.6pt;
+            color: #475569;
+            white-space: nowrap;
+        }
+
+        .strengths-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2px 18px;
+            margin: 4px 0 0;
+            padding-left: 16px;
+        }
+
+        @media print {
+            body {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .resume {
+                max-width: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume">
+        <header class="header">
+            <h1 class="name">Khan Soban</h1>
+            <div class="contact">
+                <span>Thane, Maharashtra</span>
+                <span class="sep">|</span>
+                <a href="tel:+917900088298">+91 79000 88298</a>
+                <span class="sep">|</span>
+                <a href="mailto:ksoban000@gmail.com">ksoban000@gmail.com</a>
+                <span class="sep">|</span>
+                <a href="https://github.com/ksoban7900-alt" target="_blank">github.com/ksoban7900-alt</a>
+            </div>
+            <div class="portfolio-banner">
+                <strong>Portfolio (Mobile &amp; PC):</strong>
+                <a href="https://ksoban7900-alt.github.io/sobanportanti/" target="_blank">https://ksoban7900-alt.github.io/sobanportanti/</a>
+                &nbsp;|&nbsp;
+                <strong>Interior Archive:</strong>
+                <a href="https://ksoban7900-alt.github.io/sobanportanti/interior.html" target="_blank">.../sobanportanti/interior.html</a>
+            </div>
+        </header>
+
+        <section>
+            <h2>Career Objective</h2>
+            <p>B.Sc. IT undergraduate with real-world experience managing projects, coordinating teams, and solving problems under deadlines. Seeking an IT internship to apply my web development, structured planning, and communication skills, and to grow into a software/technology role through hands-on learning.</p>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <ul>
+                <li><strong>B.Sc. IT (Integrated)</strong>, DDM Degree College | Expected Completion: 2027</li>
+                <li><strong>HSC, Science (IT)</strong>, N.K.T.T. Junior College, Thane</li>
+                <li><strong>Course in Interior Design</strong> — AutoCAD 2D Drafting, 3ds Max &amp; Space Planning</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+            <ul>
+                <li><strong>Web &amp; Frontend:</strong> HTML5, CSS3 (Flexbox, Grid), JavaScript (ES6+), React 19, React Router 7, Responsive UI Design</li>
+                <li><strong>Tools &amp; Workflow:</strong> Vite 6, Git, GitHub, GitHub Pages, Netlify, VS Code, localStorage State Management</li>
+                <li><strong>Design Tools:</strong> AutoCAD (2D Working Drawings), 3ds Max + Corona Renderer, V-Ray (Basic)</li>
+                <li><strong>Professional Skills:</strong> Project coordination, technical drawing interpretation, quality inspection, documentation, client &amp; vendor communication</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+
+            <div class="item-head">
+                <span class="item-title">DevConnect — Developer Community Platform</span>
+                <span class="item-meta"><a href="https://agent-6b2ff6cc4299632a57c4ea5c--devconnect-112.netlify.app/" target="_blank">Live Demo ↗</a></span>
+            </div>
+            <ul>
+                <li>Built a responsive developer community web app inspired by Linear, Vercel, and GitHub using React 19, Vite 6, React Router DOM 7, and Lucide Icons.</li>
+                <li>Implemented search, technology filters, and sorting across developers and projects, plus demo Login/Sign Up and a Creator Dashboard with Add / Edit / Delete CRUD persisted in <code>localStorage</code>.</li>
+            </ul>
+
+            <div class="item-head">
+                <span class="item-title">Modern 2 BHK Interior Fit-Out | Millennium, Airoli, Navi Mumbai</span>
+                <span class="item-meta"><a href="https://ksoban7900-alt.github.io/sobanportanti/interior.html" target="_blank">View Archive ↗</a></span>
+            </div>
+            <ul>
+                <li>Handled drawing-based execution and site coordination for an end-to-end residential interior project.</li>
+                <li>Developed a dual-function balcony concept dividing a large balcony into a private relaxation zone and a utility/plant area.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+
+            <div class="item-head">
+                <span class="item-title">Project Manager, Interior Projects | Truespace</span>
+                <span class="item-meta">Execution &amp; Coordination</span>
+            </div>
+            <ul>
+                <li>Managed project execution from drawing review to completion, coordinating clients, designers, contractors, and vendors across multiple sites.</li>
+                <li>Read and interpreted architectural and interior drawings to verify work matched approved specifications.</li>
+                <li>Handled escalations by finding the root cause, coordinating the right teams, and driving timely fixes.</li>
+                <li>Tracked pending work and snag lists, following up until closure for smooth project handover.</li>
+                <li>Checked workmanship, dimensions, and finishing quality through regular site inspections and progress reviews.</li>
+            </ul>
+
+            <div class="item-head">
+                <span class="item-title">Interior Contractor / Site Supervisor | GNCI</span>
+                <span class="item-meta">Residential Interiors</span>
+            </div>
+            <ul>
+                <li>Supervised residential interior and construction work with regular site inspections for quality and safety.</li>
+                <li>Provided clients with regular project updates and resolved concerns directly with the execution team.</li>
+                <li>Supported end-to-end execution, including material and work follow-ups and snag resolution.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Strengths</h2>
+            <ul class="strengths-grid">
+                <li>Strong follow-up discipline &amp; ownership until closure</li>
+                <li>Clear communication with clients, vendors &amp; teams</li>
+                <li>Attention to detail &amp; quality-focused execution</li>
+                <li>Ability to manage multiple priorities &amp; deadlines</li>
+                <li>Quick learner balancing college with real-world work</li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>
